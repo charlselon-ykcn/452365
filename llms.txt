@@ -1,7 +1,7 @@
 # Modular Collage · Creator Tools · MotionGit .motion
 
 Template and full package: https://motiongit.com/@motiongit/motiongit-promo-creator
-Version: 2.6.6-alpha.3
+Version: 2.6.6
 Demo available. Check the official page for current download availability.
 
 Declared runtime profile: html-canvas/1.
