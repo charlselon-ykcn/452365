@@ -3,7 +3,7 @@
 以模块拼贴呈现内容、素材和动画的组合关系，适合创作者工具与工作方式介绍。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-creator
-版本: 2.6.6-alpha.2
+版本: 2.6.6-alpha.3
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
